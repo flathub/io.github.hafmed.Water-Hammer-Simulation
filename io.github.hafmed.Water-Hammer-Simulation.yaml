@@ -1,6 +1,6 @@
 app-id: io.github.hafmed.Water-Hammer-Simulation
 runtime: org.kde.Platform
-runtime-version: "6.10" # Or the appropriate Qt version
+runtime-version: "6.11" # Or the appropriate Qt version
 sdk: org.kde.Sdk
 command: water_hammer_simulation
 finish-args:
@@ -13,5 +13,5 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/hafmed/Water-Hammer-Simulation/archive/refs/tags/v4.7.5-release6.tar.gz
-        sha256: 4b89a83bf6ccc99b16bdb9a78e5ff321f60257afda3eee09fc60907d4b1cde1e
+        url: https://github.com/hafmed/Water-Hammer-Simulation/archive/refs/tags/v4.8.1-release1.tar.gz
+        sha256: e03eaa732b860710d1ebbc676796ad22ce073e370c24c591bececc319c336b84
